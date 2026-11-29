@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="projects-page">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#161616">
+    <meta name="theme-color" content="#08251d">
 
     <title>My Projects | Tut Machar</title>
     <meta name="description" content="Explore software development and academic projects by Tut Machar, a Software Engineering student at Injibara University.">
@@ -25,6 +25,7 @@
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
 </head>
 
 <body>
@@ -48,6 +49,24 @@
          The menu button on phones is a hidden checkbox, so no JavaScript is needed.
     ========================================== -->
 
+    <div class="forest-scene" aria-hidden="true">
+        <svg class="forest-layer forest-far" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V650l45-95 20 38 30-78 28 48 42-112 42 104 31-42 29 78 38-54 42 91 34-47 42 76 50-120 50 98 39-57 38 78 48-122 44 102 35-48 46 76 40-55 43 81 44-119 48 101 35-47 37 78 44-113 45 98 35-46 52 76 40-119 50 104 40-56 42 78 43-121 50 100 42-54 36 74 44-104 42 94 41-55 37 76 40-109 46 99 39-50 42 77 45-102 43 96 43-57 44 74 44-105 52 97V900Z"/>
+            </g>
+        </svg>
+        <svg class="forest-layer forest-mid" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V760l36-56-18 4 43-64-20 6 47-73 45 69-19-3 40 61-20-4 39 60-20 0v140Zm170 0V720l42-70-22 5 52-83 51 82-23-4 48 70-25 0v180Zm195 0V775l35-54-19 3 44-69 43 68-21-3 37 55-19 1v124Zm167 0V695l49-82-24 4 58-93 59 91-27-3 51 81-25 2v200Zm212 0V755l38-63-22 5 48-78 52 77-24-2 41 62-22 1v145Zm190 0V700l51-86-25 4 62-99 63 97-28-2 54 83-25 3v200Zm205 0V760l37-62-20 3 47-76 49 75-23-2 41 61-22 1v140Z"/>
+            </g>
+        </svg>
+        <svg class="forest-layer forest-near" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V828l50-66-27 5 55-78-25 4 61-92 62 91-29-2 53 77-26 1 47 60-26 1v71Zm230 0V790l46-61-23 3 50-76 53 74-23 0 44 61-23 0v109Zm226 0V820l43-60-20 3 48-76 50 74-24 1 42 57-21 1v80Zm203 0V770l58-78-30 4 63-92 65 89-30-1 56 75-27 2v131Zm252 0V815l44-64-24 3 52-79 55 77-25 1 44 62-22 1v84Zm230 0V790l48-63-24 3 54-81 58 78-27 1 47 61-24 2v109Z"/>
+            </g>
+        </svg>
+        <div class="forest-mist"></div>
+    </div>
     <header class="site-header" id="top">
 
         <nav class="navbar container" aria-label="Main navigation">
@@ -99,15 +118,20 @@
             </div>
 
 
-            <!-- INTRODUCTION -->
+            <section class="projects-showcase" id="project-list" aria-labelledby="projects-heading">
+                <div class="block-heading">
+                    <span class="section-label">SELECTED WORK</span>
+                    <h2 id="projects-heading">Learning Through <span class="gradient-text">Building</span></h2>
+                    <p>Browse academic and personal projects where I put ideas into practice and grow as a developer.</p>
+                </div>
 
-            <div class="page-intro">
-                <h2>Turning Ideas Into <span class="gradient-text">Solutions</span></h2>
-                <p>
-                    Every project is an opportunity to apply knowledge,
-                    solve problems, explore technologies, and develop
-                    practical software engineering skills.
-                </p>
+            <div class="project-toolbar">
+                <div class="project-filters" role="group" aria-label="Filter projects by type">
+                    <button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true">All projects</button>
+                    <button type="button" class="project-filter" data-filter="academic" aria-pressed="false">Academic</button>
+                    <button type="button" class="project-filter" data-filter="personal" aria-pressed="false">Personal</button>
+                </div>
+                <p class="project-count" aria-live="polite">Showing all 6 projects</p>
             </div>
 
 
@@ -117,7 +141,7 @@
 
                 <!-- PROJECT 01 -->
 
-                <article class="project-card">
+                <article class="project-card" data-project-type="academic">
 
                     <div class="project-visual project-purple">
                         <i class="fas fa-vote-yea" aria-hidden="true"></i>
@@ -126,12 +150,12 @@
 
                     <div class="project-content">
 
-                        <span class="project-category">SOFTWARE ENGINEERING PROJECT</span>
+                        <span class="project-category">SOFTWARE REQUIREMENTS &amp; DBMS STUDY</span>
 
                         <h3>E-Voting System</h3>
 
                         <p>
-                            A proposed electronic voting system designed for the Injibara University Student Union. It aims to simplify student elections through digital voter registration, candidate management, and election result processing.
+                            An academic study of a proposed electronic voting system for the Injibara University Student Union. I am learning to describe its requirements in an SRS and explore the database concepts behind voter and candidate records.
                         </p>
 
                         <div class="project-tags">
@@ -144,7 +168,7 @@
                         <div class="project-footer">
                             <span class="project-status">
                                 <i class="fas fa-circle" aria-hidden="true"></i>
-                                In Development
+                                SRS &amp; DBMS Study
                             </span>
                             <span class="project-type">Academic</span>
                         </div>
@@ -155,7 +179,7 @@
 
                 <!-- PROJECT 02 -->
 
-                <article class="project-card">
+                <article class="project-card" data-project-type="academic">
 
                     <div class="project-visual project-blue">
                         <i class="fas fa-tasks" aria-hidden="true"></i>
@@ -164,12 +188,12 @@
 
                     <div class="project-content">
 
-                        <span class="project-category">DATA STRUCTURES PROJECT</span>
+                        <span class="project-category">C++ &amp; DATA STRUCTURES COURSEWORK</span>
 
                         <h3>Online Assignment Submission Tracker</h3>
 
                         <p>
-                            A student-oriented system concept for organizing assignment submissions across university courses. It explores queues, hash-based data organization, and file handling.
+                            A coursework concept for organizing assignment submissions. I am learning how queues, hashing, and file handling could support the core logic in C++.
                         </p>
 
                         <div class="project-tags">
@@ -182,7 +206,7 @@
                         <div class="project-footer">
                             <span class="project-status">
                                 <i class="fas fa-circle" aria-hidden="true"></i>
-                                Academic Project
+                                C++ Coursework
                             </span>
                             <span class="project-type">Academic</span>
                         </div>
@@ -193,7 +217,7 @@
 
                 <!-- PROJECT 03 -->
 
-                <article class="project-card">
+                <article class="project-card" data-project-type="academic">
 
                     <div class="project-visual project-pink">
                         <i class="fas fa-user-graduate" aria-hidden="true"></i>
@@ -202,12 +226,12 @@
 
                     <div class="project-content">
 
-                        <span class="project-category">PROGRAMMING PROJECT</span>
+                        <span class="project-category">C++ &amp; DBMS COURSEWORK</span>
 
                         <h3>Course Registration System</h3>
 
                         <p>
-                            A system designed to organize student course registration, course information, and enrollment records. The project explores data management and relational database concepts.
+                            A learning project exploring course and enrollment records through C++ fundamentals and relational database concepts.
                         </p>
 
                         <div class="project-tags">
@@ -220,7 +244,7 @@
                         <div class="project-footer">
                             <span class="project-status">
                                 <i class="fas fa-circle" aria-hidden="true"></i>
-                                Academic Project
+                                C++ / DBMS Study
                             </span>
                             <span class="project-type">Academic</span>
                         </div>
@@ -231,7 +255,7 @@
 
                 <!-- PROJECT 04 -->
 
-                <article class="project-card">
+                <article class="project-card" data-project-type="academic">
 
                     <div class="project-visual project-green">
                         <i class="fas fa-desktop" aria-hidden="true"></i>
@@ -240,12 +264,12 @@
 
                     <div class="project-content">
 
-                        <span class="project-category">OPERATING SYSTEMS PROJECT</span>
+                        <span class="project-category">C++ &amp; OPERATING SYSTEMS COURSEWORK</span>
 
                         <h3>User Account Management System</h3>
 
                         <p>
-                            A learning project that simulates basic user account management operations, including account creation, authentication, and account information management.
+                            A coursework study of account creation, authentication, and information management, focused on C++ fundamentals and operating-systems concepts.
                         </p>
 
                         <div class="project-tags">
@@ -257,7 +281,7 @@
                         <div class="project-footer">
                             <span class="project-status">
                                 <i class="fas fa-circle" aria-hidden="true"></i>
-                                Academic Project
+                                Coursework Study
                             </span>
                             <span class="project-type">Academic</span>
                         </div>
@@ -268,7 +292,7 @@
 
                 <!-- PROJECT 05 -->
 
-                <article class="project-card">
+                <article class="project-card" data-project-type="personal">
 
                     <div class="project-visual project-orange">
                         <i class="fas fa-globe" aria-hidden="true"></i>
@@ -305,7 +329,7 @@
 
                 <!-- PROJECT 06 -->
 
-                <article class="project-card">
+                <article class="project-card" data-project-type="academic">
 
                     <div class="project-visual project-purple">
                         <i class="fas fa-microchip" aria-hidden="true"></i>
@@ -314,12 +338,12 @@
 
                     <div class="project-content">
 
-                        <span class="project-category">MICROPROCESSOR &amp; ASSEMBLY PROJECT</span>
+                        <span class="project-category">MICROPROCESSOR &amp; ASSEMBLY STUDY</span>
 
                         <h3>8086 Microprocessor Architecture and Assembly Language Programming</h3>
 
                         <p>
-                            An academic project exploring the Intel 8086 microprocessor, including its internal architecture, pin configuration, instruction set, addressing modes, and flag registers. It also covers assembly language programs for prime number checking and factorial calculation.
+                            An academic study covering 8086 architecture, pin configuration, instructions, addressing modes, and flags, alongside introductory assembly exercises for prime checking and factorial calculation.
                         </p>
 
                         <div class="project-tags">
@@ -332,7 +356,7 @@
                         <div class="project-footer">
                             <span class="project-status">
                                 <i class="fas fa-circle" aria-hidden="true"></i>
-                                Academic Project
+                                Coursework Study
                             </span>
                             <span class="project-type">Academic</span>
                         </div>
@@ -341,15 +365,16 @@
 
                 </article>
             </div>
+            </section>
 
 
             <!-- CLOSING SECTION -->
 
-            <div class="panel">
+            <section class="panel project-closing" id="project-contact" aria-labelledby="project-contact-heading">
 
                 <i class="fas fa-code" aria-hidden="true"></i>
 
-                <h2>More Projects, <span class="gradient-text">More Possibilities.</span></h2>
+                <h2 id="project-contact-heading">More Projects, <span class="gradient-text">More Possibilities.</span></h2>
 
                 <p>
                     I am continuously exploring new technologies and
@@ -362,7 +387,7 @@
                     <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
 
-            </div>
+            </section>
 
         </section>
 
@@ -388,6 +413,9 @@
 
     </footer>
 
+    <script src="js/site.js" defer></script>
+    <script src="js/forest.js" defer></script>
+    <script src="js/projects.js" defer></script>
 </body>
 
 </html>
