@@ -1,133 +1,66 @@
-==================================================
-          PERSONAL PORTFOLIO WEBSITE
-==================================================
+TUT MACHAR — PERSONAL PORTFOLIO
+================================
 
-STUDENT INFORMATION
+Overview
+--------
+A responsive, seven-page portfolio for Tut Machar, a Software Engineering
+student at Injibara University. The site introduces Tut and presents his
+skills, projects, education, gallery, and contact details. It is built with
+HTML, CSS, and JavaScript, with no framework or build step.
 
-Name:        Tut Machar
-University:  Injibara University
-Department:  Software Engineering
-Project:     Personal Portfolio Website
-Year:        2026
+Pages
+-----
+- Home (index.html): introduction and featured content
+- About (about.html): background, interests, and goals
+- Skills (skills.html): technical skills and areas of study
+- Projects (projects.html): academic and personal work
+- Education (education.html): education and certificates
+- Gallery (gallery.html): photos and gallery categories
+- Contact (contact.html): contact information and message form
 
+Run locally
+-----------
+Open index.html in a modern browser. For local development, a simple static
+server is recommended so that browser behavior matches a hosted site. There
+is no install or compilation step.
 
-1. PROJECT DESCRIPTION
+Deployment
+----------
+This is a static website. Publish the HTML files and the css/, js/, and
+images/ folders together to any static web host. Keep the directory
+structure and filenames intact because the pages refer to these local paths.
+After publishing, check the site over HTTPS and test navigation, images,
+gallery controls, and the contact form on desktop and mobile.
 
-A seven-page personal portfolio built with HTML5 and CSS3 only
-(no JavaScript, no frameworks). It presents my background, skills,
-projects, education, photos and contact details, and adapts to
-phones, tablets and desktop screens.
+The contact form currently opens the visitor's email application with a
+pre-filled message; it does not send or store submissions on a server.
+Direct message delivery requires a backend or a form service.
 
+Technology and structure
+------------------------
+- Semantic HTML pages at the project root
+- Shared styles in css/style.css and page-specific styles in css/
+- JavaScript in js/ for shared site behavior and selected page interactions
+- Local images and icons in images/
+- Google Fonts and Font Awesome are loaded from external services; an internet
+  connection is needed for those resources. The site content and local assets
+  remain available without them.
 
-2. WEBSITE PAGES
+Key files:
+- css/style.css: shared layout, colors, navigation, and common components
+- css/home.css, about.css, skills.css, projects.css, education.css,
+  gallery.css, contact.css: page-specific styles
+- js/site.js: shared smooth back-to-top behavior
+- js/forest.js: animated forest background
+- js/home.js, about.js, projects.js: page-specific interactions
 
-1. Home       - Introduction, profile picture and social links.
-2. About      - Background, principles, community work and goals.
-3. Skills     - Technical skills and tools.
-4. Projects   - Academic and personal projects.
-5. Education  - Degree, certificate and secondary school.
-6. Gallery    - Photos with filter tabs (All, Personal,
-                Certificates, Projects, Videos).
-7. Contact    - Email, social links and a contact form.
+Performance notes
+-----------------
+Images below the initial view use lazy loading where configured, and image
+dimensions are provided to reduce layout shifts. The animated forest and
+scroll effects use JavaScript; motion is reduced for visitors who enable the
+operating system's reduced-motion preference. External fonts and icons
+depend on network availability.
 
-
-3. TECHNOLOGIES USED
-
-- HTML5 (semantic elements: header, nav, main, section, article, footer)
-- CSS3 (custom properties, Grid, Flexbox, transitions, keyframes,
-  media queries)
-- Google Fonts (Inter, Poppins) and Font Awesome icons (loaded online)
-
-
-4. PROJECT STRUCTURE
-
-Tut-Machar-Portfolio/
-|
-|-- index.html
-|-- about.html
-|-- skills.html
-|-- projects.html
-|-- education.html
-|-- gallery.html
-|-- contact.html
-|-- README.txt
-|
-|-- css/
-|   |-- style.css        (one stylesheet, 22 numbered sections)
-|
-|-- images/
-    |-- profile.jpg 
-	personal.jpg 
-	me1.jpg, university.jpg
-        programming.jpg
-	networking.jpg, 
-	cybersecurity.jpg
-        projects.jpg
-	certificate-ai-fundamentals.png
-        favicon.png 
-	apple-touch-icon.png
-
-
-5. HOW TO RUN THE WEBSITE
-
-1. Extract the project folder if it is compressed.
-2. Open the Tut Machar folder.
-3. Double-click index.html to open it in a web browser.
-4. Use the navigation menu to visit the other pages.
-
-An internet connection is needed once for the fonts and icons.
-
-
-6. WEBSITE FEATURES
-
-- Consistent navigation on every page, with the current page
-  highlighted.
-- Responsive menu: full menu on desktop, a hamburger menu on phones
-  and tablets (pure CSS, uses a hidden checkbox).
-- Gallery filter tabs (pure CSS, uses hidden radio buttons).
-  Click a photo to open the full image.
-- "Back to top" link in every footer and a "Skip to main content"
-  link for keyboard users.
-- Hover effects on cards, buttons and social icons (mouse devices).
-- Gentle animations that switch off automatically for visitors who
-  have "reduce motion" enabled.
-
-
-7. RESPONSIVE DESIGN
-
-- Desktop:      wider than 960px  - 3-column card grids
-- Tablet:       641px to 960px    - 2-column grids, hamburger menu
-- Phone:        up to 640px       - 1-column layout
-- Small phone:  up to 400px       - full-width buttons
-
-Tested at 360, 390, 768, 1024 and 1440 pixels wide.
-
-
-8. PERFORMANCE
-
-- All pictures were resized and compressed: the images folder went
-  from about 30 MB to under 1 MB.
-- Pictures below the first screen load lazily; every picture has its
-  width and height set so the page does not jump while loading.
-- The main profile picture is preloaded.
-- Only the font weights that are actually used are downloaded.
-- Animations use only transform and opacity, which keeps scrolling
-  smooth on phones.
-
-When adding new photos: resize them to about 800px wide and save
-as JPG (quality 75-80) before putting them in the images folder.
-
-
-9. IMPORTANT NOTES
-
-- The contact form is plain HTML. When a visitor presses
-  "Send Message", their email app opens with the message ready to
-  send. Receiving messages directly from the page would need a
-  backend or a form service.
-- The Videos tab in the gallery shows "Videos are coming soon"
-  until videos are added.
-
-
-==================================================
-                 END OF README
-==================================================
+When adding photos, resize and compress them for the web, use descriptive
+alt text, and preserve explicit image dimensions where practical.
