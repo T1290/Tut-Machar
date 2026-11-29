@@ -1,0 +1,87 @@
+/* Clear hierarchy and warm accents for the Education page. */
+.education-page .section-heading { margin-bottom: clamp(2.25rem, 5vw, 3rem); }
+.education-page .section-heading h1 { letter-spacing: -.04em; }
+
+.education-jump-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .65rem;
+    margin: 0 auto clamp(3rem, 6vw, 4.5rem);
+}
+.education-jump-nav a {
+    padding: .55rem .95rem;
+    border: 1px solid rgba(216, 193, 154, .2);
+    border-radius: 999px;
+    background: rgba(18, 59, 44, .72);
+    color: var(--text-secondary);
+    font-size: .84rem;
+    transition: color var(--transition), background var(--transition), border-color var(--transition), transform var(--transition);
+}
+.education-jump-nav a:hover {
+    transform: translateY(-2px);
+    border-color: #B78B45;
+    background: rgba(183, 139, 69, .1);
+    color: var(--text-primary);
+}
+.education-jump-nav a:focus-visible { color: var(--text-primary); }
+
+.education-page #academic-path,
+.education-page #ai-certificate,
+.education-page #independent-study { scroll-margin-top: calc(var(--header-height) + 1.5rem); }
+.education-page .education-history { max-width: 62rem; margin-inline: auto; }
+.education-page .education-history-heading { margin-bottom: 2.5rem; }
+.education-page .education-timeline { max-width: 58rem; }
+.education-page .education-timeline::before {
+    width: 2px;
+    background: linear-gradient(to bottom, #D8C19A 0%, rgba(183, 139, 69, .35) 70%, transparent 100%);
+}
+.education-page .timeline-icon {
+    border-color: rgba(216, 193, 154, .65);
+    background: #123B2C;
+    color: #D8C19A;
+    box-shadow: 0 0 22px rgba(183, 139, 69, .12);
+}
+.education-page .education-card {
+    padding: clamp(1.5rem, 3vw, 2rem);
+    border-color: rgba(216, 193, 154, .16);
+    background: linear-gradient(145deg, rgba(18, 59, 44, .92), rgba(8, 37, 29, .96));
+}
+.education-page .education-date {
+    padding: .35rem .7rem;
+    border: 1px solid rgba(216, 193, 154, .22);
+    border-radius: 999px;
+    background: rgba(183, 139, 69, .08);
+    color: #D8C19A;
+    letter-spacing: .08em;
+}
+.education-page .education-card h4 { color: #B78B45; }
+.education-page .education-tags span {
+    border-color: rgba(216, 193, 154, .17);
+    background: rgba(183, 139, 69, .06);
+    color: #D8CBB2;
+}
+.education-page .education-status {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .4rem .75rem;
+    border: 1px solid rgba(216, 193, 154, .18);
+    border-radius: 999px;
+    background: rgba(18, 59, 44, .7);
+    color: #D8C19A;
+}
+.education-page .education-status i { color: #B78B45; }
+.education-page .education-cert-image { border-color: rgba(216, 193, 154, .22); }
+.education-page .academic-interests { margin-top: clamp(4rem, 8vw, 6rem); }
+.education-page .academic-interests .block-heading { margin-bottom: 2rem; }
+.education-page .academic-interests .interest-card {
+    border-color: rgba(216, 193, 154, .15);
+    background: linear-gradient(145deg, rgba(18, 59, 44, .9), rgba(8, 37, 29, .94));
+}
+.education-page .academic-interests .interest-card > i { color: #D8C19A; }
+
+@media (max-width: 640px) {
+    .education-page .education-card { padding: 1.35rem; }
+    .education-page .education-jump-nav { gap: .5rem; }
+}

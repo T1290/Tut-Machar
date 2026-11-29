@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="about-page">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#161616">
+    <meta name="theme-color" content="#08251d">
 
     <title>About | Tut Machar</title>
     <meta name="description" content="About Tut Machar: a Software Engineering student at Injibara University with a growing interest in cybersecurity, community teaching and meaningful technology.">
@@ -25,6 +25,7 @@
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
 </head>
 
 <body>
@@ -48,6 +49,24 @@
          The menu button on phones is a hidden checkbox, so no JavaScript is needed.
     ========================================== -->
 
+    <div class="forest-scene" aria-hidden="true">
+        <svg class="forest-layer forest-far" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V650l45-95 20 38 30-78 28 48 42-112 42 104 31-42 29 78 38-54 42 91 34-47 42 76 50-120 50 98 39-57 38 78 48-122 44 102 35-48 46 76 40-55 43 81 44-119 48 101 35-47 37 78 44-113 45 98 35-46 52 76 40-119 50 104 40-56 42 78 43-121 50 100 42-54 36 74 44-104 42 94 41-55 37 76 40-109 46 99 39-50 42 77 45-102 43 96 43-57 44 74 44-105 52 97V900Z"/>
+            </g>
+        </svg>
+        <svg class="forest-layer forest-mid" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V760l36-56-18 4 43-64-20 6 47-73 45 69-19-3 40 61-20-4 39 60-20 0v140Zm170 0V720l42-70-22 5 52-83 51 82-23-4 48 70-25 0v180Zm195 0V775l35-54-19 3 44-69 43 68-21-3 37 55-19 1v124Zm167 0V695l49-82-24 4 58-93 59 91-27-3 51 81-25 2v200Zm212 0V755l38-63-22 5 48-78 52 77-24-2 41 62-22 1v145Zm190 0V700l51-86-25 4 62-99 63 97-28-2 54 83-25 3v200Zm205 0V760l37-62-20 3 47-76 49 75-23-2 41 61-22 1v140Z"/>
+            </g>
+        </svg>
+        <svg class="forest-layer forest-near" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V828l50-66-27 5 55-78-25 4 61-92 62 91-29-2 53 77-26 1 47 60-26 1v71Zm230 0V790l46-61-23 3 50-76 53 74-23 0 44 61-23 0v109Zm226 0V820l43-60-20 3 48-76 50 74-24 1 42 57-21 1v80Zm203 0V770l58-78-30 4 63-92 65 89-30-1 56 75-27 2v131Zm252 0V815l44-64-24 3 52-79 55 77-25 1 44 62-22 1v84Zm230 0V790l48-63-24 3 54-81 58 78-27 1 47 61-24 2v109Z"/>
+            </g>
+        </svg>
+        <div class="forest-mist"></div>
+    </div>
     <header class="site-header" id="top">
 
         <nav class="navbar container" aria-label="Main navigation">
@@ -98,10 +117,18 @@
                 </p>
             </div>
 
+            <nav class="about-page-nav" aria-label="About page sections">
+                <a href="#profile">Profile</a>
+                <a href="#focus">Cybersecurity</a>
+                <a href="#principles">Principles</a>
+                <a href="#journey">Beyond technology</a>
+                <a href="#connect">Connect</a>
+            </nav>
+
 
             <!-- 1. WHO I AM -->
 
-            <div class="about-content">
+            <section class="about-content" id="profile" aria-labelledby="profile-heading">
 
                 <div class="about-image">
                     <div class="about-image-decoration" aria-hidden="true"></div>
@@ -115,7 +142,7 @@
 
                 <div class="about-text">
 
-                    <h2>
+                    <h2 id="profile-heading">
                         Software Engineering Student with a Growing Interest in
                         <span class="gradient-text">Cybersecurity</span>
                     </h2>
@@ -176,16 +203,16 @@
 
                 </div>
 
-            </div>
+            </section>
 
 
             <!-- 2. CYBERSECURITY DIRECTION -->
 
-            <div class="panel panel-top">
+            <section class="panel panel-top about-focus" id="focus" aria-labelledby="focus-heading">
 
                 <i class="fas fa-user-shield" aria-hidden="true"></i>
 
-                <h2>My Direction in <span class="gradient-text">Cybersecurity</span></h2>
+                <h2 id="focus-heading">My Direction in <span class="gradient-text">Cybersecurity</span></h2>
 
                 <p>
                     Within cybersecurity, I want to understand how vulnerabilities
@@ -195,16 +222,16 @@
                     study and professional growth.
                 </p>
 
-            </div>
+            </section>
 
 
             <!-- 3. PRINCIPLES -->
 
-            <div class="about-block">
+            <section class="about-block" id="principles" aria-labelledby="principles-heading">
 
                 <div class="block-heading">
                     <span class="section-label">PRINCIPLES</span>
-                    <h2>What Guides <span class="gradient-text">My Work</span></h2>
+                    <h2 id="principles-heading">What Guides <span class="gradient-text">My Work</span></h2>
                     <p>
                         The way I learn, work and relate to others is shaped by
                         a few principles I try to put into practice.
@@ -251,16 +278,16 @@
 
                 </div>
 
-            </div>
+            </section>
 
 
             <!-- 4. COMMUNITY, GOALS AND LIFE OUTSIDE TECH -->
 
-            <div class="about-block">
+            <section class="about-block" id="journey" aria-labelledby="journey-heading">
 
                 <div class="block-heading">
                     <span class="section-label">BEYOND THE SCREEN</span>
-                    <h2>Community, Goals <span class="gradient-text">&amp; Life</span></h2>
+                    <h2 id="journey-heading">Community, Goals <span class="gradient-text">&amp; Life</span></h2>
                     <p>What I do for others, where I am heading, and how I unwind.</p>
                 </div>
 
@@ -303,16 +330,16 @@
 
                 </div>
 
-            </div>
+            </section>
 
 
             <!-- 5. CLOSING MESSAGE -->
 
-            <div class="panel">
+            <section class="panel about-connect" id="connect" aria-labelledby="connect-heading">
 
                 <i class="fas fa-quote-left" aria-hidden="true"></i>
 
-                <h2>Building a Future <span class="gradient-text">Worth Sharing.</span></h2>
+                <h2 id="connect-heading">Building a Future <span class="gradient-text">Worth Sharing.</span></h2>
 
                 <p>
                     I hope to build a future in which my knowledge, skills and
@@ -329,7 +356,7 @@
                     Get in touch <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
 
-            </div>
+            </section>
 
         </section>
 
@@ -349,12 +376,15 @@
                 All Rights Reserved.
             </p>
 
-            <a class="back-to-top" href="#top">Back to top &uarr;</a>
+            <a class="back-to-top" href="#top" aria-label="Back to the top of this page">Back to top &uarr;</a>
 
         </div>
 
     </footer>
 
+    <script src="js/site.js" defer></script>
+    <script src="js/forest.js" defer></script>
+    <script src="js/about.js" defer></script>
 </body>
 
 </html>

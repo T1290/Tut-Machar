@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="education-page">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#161616">
+    <meta name="theme-color" content="#08251d">
 
     <title>Education | Tut Machar</title>
     <meta name="description" content="Education of Tut Machar: Bachelor&rsquo;s degree in Software Engineering at Injibara University (2025 to present) and a Udacity AI Fundamentals Nanodegree (2026).">
@@ -25,6 +25,7 @@
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/education.css">
 </head>
 
 <body>
@@ -48,6 +49,24 @@
          The menu button on phones is a hidden checkbox, so no JavaScript is needed.
     ========================================== -->
 
+    <div class="forest-scene" aria-hidden="true">
+        <svg class="forest-layer forest-far" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V650l45-95 20 38 30-78 28 48 42-112 42 104 31-42 29 78 38-54 42 91 34-47 42 76 50-120 50 98 39-57 38 78 48-122 44 102 35-48 46 76 40-55 43 81 44-119 48 101 35-47 37 78 44-113 45 98 35-46 52 76 40-119 50 104 40-56 42 78 43-121 50 100 42-54 36 74 44-104 42 94 41-55 37 76 40-109 46 99 39-50 42 77 45-102 43 96 43-57 44 74 44-105 52 97V900Z"/>
+            </g>
+        </svg>
+        <svg class="forest-layer forest-mid" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V760l36-56-18 4 43-64-20 6 47-73 45 69-19-3 40 61-20-4 39 60-20 0v140Zm170 0V720l42-70-22 5 52-83 51 82-23-4 48 70-25 0v180Zm195 0V775l35-54-19 3 44-69 43 68-21-3 37 55-19 1v124Zm167 0V695l49-82-24 4 58-93 59 91-27-3 51 81-25 2v200Zm212 0V755l38-63-22 5 48-78 52 77-24-2 41 62-22 1v145Zm190 0V700l51-86-25 4 62-99 63 97-28-2 54 83-25 3v200Zm205 0V760l37-62-20 3 47-76 49 75-23-2 41 61-22 1v140Z"/>
+            </g>
+        </svg>
+        <svg class="forest-layer forest-near" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+            <g class="forest-trees">
+                <path d="M0 900V828l50-66-27 5 55-78-25 4 61-92 62 91-29-2 53 77-26 1 47 60-26 1v71Zm230 0V790l46-61-23 3 50-76 53 74-23 0 44 61-23 0v109Zm226 0V820l43-60-20 3 48-76 50 74-24 1 42 57-21 1v80Zm203 0V770l58-78-30 4 63-92 65 89-30-1 56 75-27 2v131Zm252 0V815l44-64-24 3 52-79 55 77-25 1 44 62-22 1v84Zm230 0V790l48-63-24 3 54-81 58 78-27 1 47 61-24 2v109Z"/>
+            </g>
+        </svg>
+        <div class="forest-mist"></div>
+    </div>
     <header class="site-header" id="top">
 
         <nav class="navbar container" aria-label="Main navigation">
@@ -98,8 +117,21 @@
                 </p>
             </div>
 
+            <nav class="education-jump-nav" aria-label="Education page sections">
+                <a href="#academic-path">Academic path</a>
+                <a href="#ai-certificate">Certificate</a>
+                <a href="#independent-study">Independent study</a>
+            </nav>
+
 
             <!-- TIMELINE: NEWEST FIRST -->
+
+            <section class="education-history" id="academic-path" aria-labelledby="academic-path-heading">
+                <div class="block-heading education-history-heading">
+                    <span class="section-label">EDUCATION &amp; TRAINING</span>
+                    <h2 id="academic-path-heading">My Academic <span class="gradient-text">Path</span></h2>
+                    <p>Formal study and focused training, listed from current work to earlier milestones.</p>
+                </div>
 
             <div class="education-timeline">
 
@@ -150,7 +182,7 @@
 
                 <!-- CERTIFICATION -->
 
-                <article class="education-item">
+                <article class="education-item" id="ai-certificate">
 
                     <div class="timeline-icon">
                         <i class="fas fa-certificate" aria-hidden="true"></i>
@@ -228,15 +260,16 @@
 
 
             </div>
+            </section>
 
 
             <!-- INDEPENDENT STUDY -->
 
-            <div class="academic-interests">
+            <section class="academic-interests" id="independent-study" aria-labelledby="independent-study-heading">
 
                 <div class="block-heading">
                     <span class="section-label">INDEPENDENT STUDY</span>
-                    <h2>Areas I Explore <span class="gradient-text">Beyond the Classroom</span></h2>
+                    <h2 id="independent-study-heading">Areas I Explore <span class="gradient-text">Beyond the Classroom</span></h2>
                 </div>
 
                 <div class="interests-grid">
@@ -268,7 +301,7 @@
                     </div>
                 </div>
 
-            </div>
+            </section>
 
         </section>
 
@@ -294,6 +327,8 @@
 
     </footer>
 
+    <script src="js/site.js" defer></script>
+    <script src="js/forest.js" defer></script>
 </body>
 
 </html>
