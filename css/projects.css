@@ -133,3 +133,26 @@
     line-height: 1.75;
 }
 .project-responsibilities strong { color: var(--text-primary); }
+
+.project-live-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55rem;
+    width: 100%;
+    min-height: 44px;
+    margin-top: .9rem;
+    padding: .7rem 1rem;
+    border: 1px solid rgba(216, 193, 154, .48);
+    border-radius: 11px;
+    background: linear-gradient(135deg, #D8C19A, #B78B45);
+    color: #08251D;
+    font-size: .87rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+}
+.project-live-link:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(183, 139, 69, .22); filter: brightness(1.05); }
+.project-live-link:focus-visible { outline: 2px solid #D8C19A; outline-offset: 3px; }
+.project-live-link span { transition: transform var(--transition); }
+.project-live-link:hover span { transform: translate(2px, -2px); }
