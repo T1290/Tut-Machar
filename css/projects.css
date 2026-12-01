@@ -94,3 +94,42 @@
     .projects-page .project-card,
     .projects-page .project-filter { transition: none; }
 }
+
+.project-credit {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 1.1rem 0 .65rem;
+    padding: .8rem .95rem;
+    border: 1px solid rgba(216, 193, 154, .18);
+    border-radius: 12px;
+    background: rgba(8, 37, 29, .48);
+    color: var(--text-secondary);
+    font-size: .84rem;
+}
+.project-credit > span {
+    color: #B78B45;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.project-credit a {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    color: var(--text-primary);
+    font-weight: 700;
+    text-decoration: none;
+    transition: color var(--transition), transform var(--transition);
+}
+.project-credit a:hover { color: #D8C19A; transform: translateX(2px); }
+.project-credit a:focus-visible { outline: 2px solid #D8C19A; outline-offset: 3px; border-radius: 3px; }
+.project-responsibilities {
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+    font-size: .84rem;
+    line-height: 1.75;
+}
+.project-responsibilities strong { color: var(--text-primary); }
