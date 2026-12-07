@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#08251d">
+    <meta name="theme-color" content="#061c15">
 
     <title>My Projects | Tut Machar</title>
     <meta name="description" content="Explore software development and academic projects by Tut Machar, a Software Engineering student at Injibara University.">
@@ -14,18 +14,24 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-    <!-- Fonts: connect early and load only the weights the design uses -->
+    <!-- Fonts & Icons: early connection + non-blocking preload -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap">
-
-    <!-- Font Awesome (icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </noscript>
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/projects.css">
+    <script type="speculationrules">{"prerender":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}]}</script>
 </head>
 
 <body>
@@ -33,8 +39,11 @@
     <!-- Lets keyboard users jump past the navigation -->
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- Decorative background dots -->
+    <!-- Decorative enchanted fireflies -->
     <div class="background-particles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
         <span></span>
         <span></span>
         <span></span>
@@ -127,9 +136,9 @@
 
             <div class="project-toolbar">
                 <div class="project-filters" role="group" aria-label="Filter projects by type">
-                    <button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true">All projects</button>
-                    <button type="button" class="project-filter" data-filter="academic" aria-pressed="false">Academic</button>
-                    <button type="button" class="project-filter" data-filter="personal" aria-pressed="false">Personal</button>
+                    <button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true">All projects (7)</button>
+                    <button type="button" class="project-filter" data-filter="academic" aria-pressed="false">Academic (6)</button>
+                    <button type="button" class="project-filter" data-filter="personal" aria-pressed="false">Personal (1)</button>
                 </div>
                 <p class="project-count" aria-live="polite">Showing all 7 projects</p>
             </div>
@@ -138,6 +147,32 @@
             <!-- PROJECT GRID -->
 
             <div class="projects-grid">
+
+                <!-- FEATURED PROJECT: CIPHERLAB -->
+
+                <article class="project-card project-card--featured" data-project-type="academic">
+                    <div class="project-visual project-green">
+                        <span class="project-featured-badge"><i class="fas fa-star" aria-hidden="true"></i> Featured</span>
+                        <i class="fas fa-lock" aria-hidden="true"></i>
+                        <span class="project-visual-subtitle">Interactive Cryptography Workbench</span>
+                        <span class="project-number">07</span>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">COMPUTER SECURITY &middot; CLASSICAL CRYPTOGRAPHY</span>
+                        <h3>CipherLab &mdash; Classical Cryptography Workbench</h3>
+                        <p>An interactive browser-based learning tool for encrypting and decrypting messages with five classical ciphers. It includes formula guides, worked examples, input validation, and clear explanations of each method&rsquo;s security limits.</p>
+                        <div class="project-credit"><span>Developer</span><a href="about.html" aria-label="View Tut Machar’s profile">Tut Machar <span aria-hidden="true">&nearr;</span></a></div>
+                        <p class="project-responsibilities"><strong>My responsibilities:</strong> cipher logic, frontend development, UI/UX, validation and testing, documentation, and presentation.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript Modules</span><span>Web Crypto API</span><span>Responsive Design</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status"><i class="fas fa-circle" aria-hidden="true"></i> Academic Project</span>
+                            <span class="project-type">Academic</span>
+                        </div>
+                        <a class="project-live-link" href="https://ultronx6.netlify.app/" target="_blank" rel="noopener noreferrer">Open live CipherLab <span aria-hidden="true">&nearr;</span></a>
+                    </div>
+                </article>
 
                 <!-- PROJECT 01 -->
 
@@ -365,29 +400,6 @@
 
                 </article>
 
-                <!-- PROJECT 07 -->
-
-                <article class="project-card" data-project-type="academic">
-                    <div class="project-visual project-green">
-                        <i class="fas fa-lock" aria-hidden="true"></i>
-                        <span class="project-number">07</span>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category">COMPUTER SECURITY · CLASSICAL CRYPTOGRAPHY</span>
-                        <h3>CipherLab — Classical Cryptography Workbench</h3>
-                        <p>An interactive browser-based learning tool for encrypting and decrypting messages with five classical ciphers. It includes formula guides, worked examples, input validation, and clear explanations of each method’s security limits.</p>
-                        <div class="project-credit"><span>Developer</span><a href="about.html" aria-label="View Tut Machar’s profile">Tut Machar <span aria-hidden="true">↗</span></a></div>
-                        <p class="project-responsibilities"><strong>My responsibilities:</strong> cipher logic, frontend development, UI/UX, validation and testing, documentation, and presentation.</p>
-                        <div class="project-tags">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript Modules</span><span>Web Crypto API</span><span>Responsive Design</span>
-                        </div>
-                        <div class="project-footer">
-                            <span class="project-status"><i class="fas fa-circle" aria-hidden="true"></i> Academic Project</span>
-                            <span class="project-type">Academic</span>
-                        </div>
-                        <a class="project-live-link" href="https://ultronx6.netlify.app/" target="_blank" rel="noopener noreferrer">Open live CipherLab <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
             </div>
             </section>
 

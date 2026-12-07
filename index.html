@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#08251d">
+    <meta name="theme-color" content="#061c15">
 
     <title>Home | Tut Machar</title>
     <meta name="description" content="Tut Machar is a Software Engineering student at Injibara University with a passion for programming, networking and cybersecurity.">
@@ -14,14 +14,19 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-    <!-- Fonts: connect early and load only the weights the design uses -->
+    <!-- Fonts & Icons: early connection + non-blocking preload -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap">
-
-    <!-- Font Awesome (icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </noscript>
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
@@ -29,6 +34,7 @@
 
     <!-- Start downloading the main picture right away -->
     <link rel="preload" as="image" href="images/profile.jpg" fetchpriority="high">
+    <script type="speculationrules">{"prerender":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}]}</script>
 </head>
 
 <body>
@@ -36,8 +42,11 @@
     <!-- Lets keyboard users jump past the navigation -->
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- Decorative background dots -->
+    <!-- Decorative enchanted fireflies -->
     <div class="background-particles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
         <span></span>
         <span></span>
         <span></span>
@@ -148,6 +157,7 @@
 
                         <a href="contact.html" class="btn btn-outline">
                             Contact Me
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
                         </a>
 
                     </div>
@@ -224,6 +234,63 @@
                     </div>
 
                 </div>
+
+            </div>
+
+        </section>
+
+        <!-- CORE REALMS / PORTFOLIO HIGHLIGHTS -->
+        <section class="home-overview container" aria-labelledby="overview-heading">
+
+            <div class="block-heading">
+                <span class="section-label">PORTFOLIO REALMS</span>
+                <h2 id="overview-heading">Explore My <span class="gradient-text">Craft</span></h2>
+                <p>Navigate directly to my core technical skills, featured builds, and academic milestones.</p>
+            </div>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <div class="overview-card-head">
+                        <div class="overview-icon">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                        </div>
+                        <span class="overview-eyebrow">Foundations</span>
+                    </div>
+                    <h3>Skills &amp; Toolset</h3>
+                    <p>Developing practical foundations across C++, Java, HTML5/CSS3, relational databases, networking, and cybersecurity.</p>
+                    <a href="skills.html" class="btn btn-outline">
+                        View Skills <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </article>
+
+                <article class="overview-card">
+                    <div class="overview-card-head">
+                        <div class="overview-icon">
+                            <i class="fas fa-lock" aria-hidden="true"></i>
+                        </div>
+                        <span class="overview-eyebrow">Featured Work</span>
+                    </div>
+                    <h3>Projects &amp; CipherLab</h3>
+                    <p>Seven academic and personal builds, highlighted by CipherLab&mdash;an interactive classical cryptography workbench.</p>
+                    <a href="projects.html" class="btn btn-primary">
+                        Browse Projects <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </article>
+
+                <article class="overview-card">
+                    <div class="overview-card-head">
+                        <div class="overview-icon">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                        </div>
+                        <span class="overview-eyebrow">Credentials</span>
+                    </div>
+                    <h3>Education &amp; AI Study</h3>
+                    <p>Pursuing a Software Engineering degree at Injibara University alongside a verified Udacity AI Fundamentals Nanodegree.</p>
+                    <a href="education.html" class="btn btn-outline">
+                        See Journey <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </article>
 
             </div>
 

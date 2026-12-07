@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#08251d">
+    <meta name="theme-color" content="#061c15">
 
     <title>My Skills | Tut Machar</title>
     <meta name="description" content="Explore Tut Machar's technical skills and areas of interest in software engineering, programming, networking, and cybersecurity.">
@@ -14,18 +14,24 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-    <!-- Fonts: connect early and load only the weights the design uses -->
+    <!-- Fonts & Icons: early connection + non-blocking preload -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap">
-
-    <!-- Font Awesome (icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Poppins:wght@600;700;800&amp;display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </noscript>
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/skills.css">
+    <script type="speculationrules">{"prerender":[{"where":{"href_matches":"*.html"},"eagerness":"moderate"}]}</script>
 </head>
 
 <body>
@@ -33,8 +39,11 @@
     <!-- Lets keyboard users jump past the navigation -->
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- Decorative background dots -->
+    <!-- Decorative enchanted fireflies -->
     <div class="background-particles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
         <span></span>
         <span></span>
         <span></span>
@@ -135,8 +144,11 @@
 
                 <article class="skill-card">
 
-                    <div class="skill-icon">
-                        <i class="fas fa-code" aria-hidden="true"></i>
+                    <div class="skill-card-head">
+                        <div class="skill-icon">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                        </div>
+                        <span class="skill-domain">Core Stack</span>
                     </div>
 
                     <h3>Programming &amp; Web Development</h3>
@@ -156,8 +168,11 @@
 
                 <article class="skill-card">
 
-                    <div class="skill-icon">
-                        <i class="fas fa-database" aria-hidden="true"></i>
+                    <div class="skill-card-head">
+                        <div class="skill-icon">
+                            <i class="fas fa-database" aria-hidden="true"></i>
+                        </div>
+                        <span class="skill-domain">Data Layer</span>
                     </div>
 
                     <h3>Database Management</h3>
@@ -176,8 +191,11 @@
 
                 <article class="skill-card">
 
-                    <div class="skill-icon">
-                        <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                    <div class="skill-card-head">
+                        <div class="skill-icon">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                        </div>
+                        <span class="skill-domain">Defense</span>
                     </div>
 
                     <h3>Cybersecurity</h3>
@@ -198,8 +216,11 @@
 
                 <article class="skill-card">
 
-                    <div class="skill-icon">
-                        <i class="fas fa-network-wired" aria-hidden="true"></i>
+                    <div class="skill-card-head">
+                        <div class="skill-icon">
+                            <i class="fas fa-network-wired" aria-hidden="true"></i>
+                        </div>
+                        <span class="skill-domain">Infrastructure</span>
                     </div>
 
                     <h3>Computer Networking</h3>
@@ -220,8 +241,11 @@
 
                 <article class="skill-card">
 
-                    <div class="skill-icon">
-                        <i class="fas fa-project-diagram" aria-hidden="true"></i>
+                    <div class="skill-card-head">
+                        <div class="skill-icon">
+                            <i class="fas fa-project-diagram" aria-hidden="true"></i>
+                        </div>
+                        <span class="skill-domain">Foundations</span>
                     </div>
 
                     <h3>Data Structures &amp; Algorithms</h3>
@@ -240,8 +264,11 @@
 
                 <article class="skill-card">
 
-                    <div class="skill-icon">
-                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                    <div class="skill-card-head">
+                        <div class="skill-icon">
+                            <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                        </div>
+                        <span class="skill-domain">Lifecycle</span>
                     </div>
 
                     <h3>Software Engineering</h3>
@@ -276,30 +303,35 @@
                     <div class="tool-item">
                         <i class="fas fa-code" aria-hidden="true"></i>
                         <span>VS Code</span>
+                        <small>Code Editor</small>
                     </div>
 
 
                     <div class="tool-item">
                         <i class="fab fa-github" aria-hidden="true"></i>
                         <span>GitHub</span>
+                        <small>Version Control</small>
                     </div>
 
 
                     <div class="tool-item">
                         <i class="fas fa-database" aria-hidden="true"></i>
                         <span>MySQL</span>
+                        <small>Relational DBMS</small>
                     </div>
 
 
                     <div class="tool-item">
                         <i class="fas fa-network-wired" aria-hidden="true"></i>
                         <span>Packet Tracer</span>
+                        <small>Network Simulator</small>
                     </div>
 
 
                     <div class="tool-item">
                         <i class="fab fa-linux" aria-hidden="true"></i>
                         <span>Linux</span>
+                        <small>Operating System</small>
                     </div>
                 </div>
 

@@ -1,17 +1,8 @@
 (() => {
     const portrait = document.querySelector('.profile-frame');
     const visual = document.querySelector('.hero-visual');
-    const menu = document.querySelector('#menu-toggle');
-    const navLinks = document.querySelectorAll('.nav-links a');
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
-
-    // Keep the mobile menu easy to use with either a link or the back button.
-    navLinks.forEach((link) => {
-        link.addEventListener('click', () => {
-            if (menu) menu.checked = false;
-        });
-    });
 
     // Give the portrait a subtle 3D response on mouse devices only.
     if (!portrait || !visual || reduceMotion.matches || !finePointer.matches) return;
