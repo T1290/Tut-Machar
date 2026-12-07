@@ -2,6 +2,7 @@
     const filterButtons = document.querySelectorAll('.project-filter');
     const projectCards = document.querySelectorAll('.project-card[data-project-type]');
     const count = document.querySelector('.project-count');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     if (!filterButtons.length || !projectCards.length) return;
 
@@ -11,7 +12,15 @@
         projectCards.forEach((card) => {
             const shouldShow = filter === 'all' || card.dataset.projectType === filter;
             card.hidden = !shouldShow;
-            if (shouldShow) visibleCount += 1;
+
+            if (shouldShow) {
+                visibleCount += 1;
+                if (!reduceMotion.matches) {
+                    card.style.animation = 'none';
+                    void card.offsetHeight;
+                    card.style.animation = '';
+                }
+            }
         });
 
         filterButtons.forEach((button) => {
@@ -21,9 +30,10 @@
         });
 
         if (count) {
+            const prefix = filter === 'all' ? 'all ' : '';
             const group = filter === 'all' ? '' : `${filter} `;
             const noun = visibleCount === 1 ? 'project' : 'projects';
-            count.textContent = `Showing ${visibleCount} ${group}${noun}`;
+            count.textContent = `Showing ${prefix}${visibleCount} ${group}${noun}`;
         }
     };
 
